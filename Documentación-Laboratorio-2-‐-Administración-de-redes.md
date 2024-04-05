@@ -19,3 +19,6 @@
 ## Configuración de los switches:
 
 # 3. Configuración de servicios de red requeridos:
+# 4. Configuración de filtros de paquetes:
+# 5. Configuración de protocolos para comunicación intra e inter VLANs y enrutamiento:
+# 6. Configuración del servicio de migración:
