@@ -16,31 +16,6 @@
 # 2. Montaje de la topología de red en Cisco Packet Tracer:
 ![](https://i.ibb.co/Ct1XK8H/topologia.png)
 ## Configuración de los routers:
-ipv6 unicast-routing
-int fa0/0
-no shut
-ipv6 nd managed-config-flag
-end
-config t
-int fa0/0.10
-encapsulation dot1q 10
-ipv6 address FE80::1 link-local
-ipv6 address 2001:1200:A1::1/64
-exit
-int fa0/0.20
-encapsulation dot1q 20
-ipv6 address FE80::2 link-local
-ipv6 address 2001:1200:A1:1::1/64
-exit
-int fa0/0.30
-encapsulation dot1q 30
-ipv6 address FE80::3 link-local
-ipv6 address 2001:1200:A1:2::1/64
-exit
-int fa0/0.40
-encapsulation dot1q 40
-ipv6 address FE80::4 link-local
-ipv6 address 2001:1200:A1:3::1/64
-exit
-do wr
-do show start
+## Configuración de los switches:
+
+# 3. Configuración de servicios de red requeridos:
