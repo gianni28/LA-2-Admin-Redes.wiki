@@ -20,18 +20,17 @@
 ![](https://i.ibb.co/8YT8wGX/routers.png)
 ![](https://i.ibb.co/SNqJHCr/subneteo-routers.png)
 
-# 2. Montaje de la topología de red en Cisco Packet Tracer:
+# 2. Montaje de la topología de red en Cisco Packet Tracer y configuración de servicios de red:
 ![](https://i.ibb.co/Ct1XK8H/topologia.png)
 ## Configuración de los routers:
 ## Configuración de los switches:
 
-# 3. Configuración de servicios de red requeridos:
-# 4. Configuración de filtros de paquetes:
-# 5. Configuración de protocolos para comunicación intra e inter VLANs y enrutamiento:
+# 3. Configuración de filtros de paquetes:
+# 4. Configuración de protocolos para comunicación intra e inter VLANs y enrutamiento:
 ## Configuración inter-VLAN IPv6 BOG:
 * Crear las VLANS y configurar el enlace trunk.
 * Configurar direcciones IPV6 a las subinterfaces de los routers, incluir tanto enlace local como GUA.
 * Configurar IPV6 en los PCs de cada LAN.
 * ![](https://i.ibb.co/mFDrKnW/config-router.png)
-# 6. Configuración del servicio de migración:
+# 5. Configuración del servicio de migración:
 # Cronograma de reuniones:
