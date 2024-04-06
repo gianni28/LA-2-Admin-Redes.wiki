@@ -8,18 +8,18 @@ Para Bogota se le asignó una Vlan para pc1 y pc3, pc2 y pc4, server e impresora
 ![](https://i.ibb.co/f2JbVWg/BOg.png)
 ![](https://i.ibb.co/S6gwGzV/intranet-bog.png)
 
-## 2.a Subneteo de la intranet MAD:
+## 1.b Subneteo de la intranet MAD:
 ![](https://i.ibb.co/cF3J4Mp/MAD.png)
 ![](https://i.ibb.co/WFVgbwR/intranet-mad.png)
 
-## 3.a Subneteo DMZ e ISP BOG:
+## 1.c Subneteo DMZ e ISP BOG:
 ![](https://i.ibb.co/0nMVfYF/DMZ.png)
 ![](https://i.ibb.co/r58LTz8/Captura-de-pantalla-2024-04-05-181944.png)
 
-## 4.a Subneteo ISP ESP:
+## 1.d Subneteo ISP ESP:
 ![](https://i.ibb.co/0hsZGv9/ISP-ESP.png)
 
-## 5.a Subneteo routers:
+## 1.e Subneteo routers:
 ![](https://i.ibb.co/8YT8wGX/routers.png)
 ![](https://i.ibb.co/SNqJHCr/subneteo-routers.png)
 
