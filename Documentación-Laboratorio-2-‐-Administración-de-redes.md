@@ -30,8 +30,14 @@ Para Bogota se le asignó una Vlan para pc1 y pc3, pc2 y pc4, server e impresora
 ### Switches:
 Se aplicaron los modelos establecidos de Router y los Switch 
 Para la realización, en los switches de la red de Bogotá Gig0/1 y el Gig0/2 se hace modo Trunk para el traspaso de información, consecuentemente se realiza la creación de cada VLAN creándole su respectivo nombre y después su salida, el paso a seguir es que se le asigna cada VLAN a la salida (ver imagen).
+
 ![](https://i.ibb.co/GM28TpT/Switch-BOG.png)
+
 ### Router:
+El router genera la conexión entre todas las Vlans, es necesario incluir ipv6 unicast-routing, en el Fa0/0 se introduce el comando no shut para encenderlo, y se le introduce config-flag para que se realice el manejo de la configuración de cada ip. 
+Ahora se crea cada una de las interfaces, en el caso de Bog es la salida 0.0 la configuración de la Vlan se muestra como int Fa0/0.10, con su dirección ip con su encapsulamiento, y de la misma manera con las demás, finalmente se guarda la configuración.
+Con esto listo, se asigna de manera manual la dirección para cada uno, dado que el servidor no se ultilizo para DHCP a este se le puede dar otro uso como la venta, se eligió la forma estática dado que no son muchos los dispositivos que tiene la red y facilita su implementación.
+
 ## Configuración de red MAD:
 * Para una asignación eficiente, optamos por usar stateful.
 * Con esto conseguimos que, desde el principio, cada dispositivo tiene una IP asignada y conoce la información de su servidor DNS.
