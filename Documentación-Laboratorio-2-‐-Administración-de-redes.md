@@ -99,6 +99,19 @@ Para la configuración del túnel, hay ciertas modificaciones que se tuvieron qu
 # Cronograma de reuniones:
 ![](https://i.ibb.co/mNVWdPk/exc.png)
 
+# Pregunta Resultados y analisis
+## Compare  y expliquelas  tablas  de  enrutamiento IPv4  e  IPv6 de  los  routers  ISP_BOG  e  ISP_ESP.  ¿Qué información relevante arrojan? ¿Qué criterio utilizan para escoger la mejor ruta?
+
+<img width="468" alt="image" src="https://github.com/gianni28/LA-2-Admin-Redes/assets/78186138/df4c50b3-9a4c-44bc-a420-a6705a1a8fc5">
+
+La información es bastante relevante, pues muestra de qué manera encuentran las diferentes redes, mostrando la interfaz conectada, la red por donde pasa y el tiempo que se demora. Las tablas de enrutamiento ipv4 son bastante parecidas pues ambos utilizan el protocolo de enrutamiento EIGRP y este escoge la mejor ruta.
+
+<img width="468" alt="image" src="https://github.com/gianni28/LA-2-Admin-Redes/assets/78186138/4efec2cf-fc25-4dbe-bf4b-c496f94c7c9a">
+
+Para estas tablas de enrutamiento ipv6, la principal diferencia es la cantidad de redes, pues en la de BOG también están enrutadas las de DMZ. Además, se puede ver todas las vlan de cada una de las redes (BOG y MAD), como el túnel realizado para la comunicación entre estos. Ninguno de las dos cuentas con protocolo de enrutamiento, lo cual complica la forma de escoger la mejor ruta.
+
+
+
 # Retos presentados:
 * No se pudo utilizar el servidor DHCP en la red de Bogotá, debido a que el router no posee de una función que si se tiene con IPv4 (helper address), por ello la red no pudo detectarlo.
 * No se pudo lograr la conexión con el túnel ISATAP, aunque no se conoce el motivo debido a que las direcciones se asignaron correctamente, creemos que puede haber sido un error en algun comando.
@@ -109,6 +122,12 @@ Para la configuración del túnel, hay ciertas modificaciones que se tuvieron qu
 # Recomendaciones:
 * Para los videos, deberíamos hablar más rapidamente para que los videos no sobrepasaran la duración establecida.
 * Para el proyecto, dividir mejor las tareas para encontrar los errores a tiempo.
+
+# Auto-evaluacion trabajo miembros:
+### Felipe Mendoza 5/5
+### Giovanni Raffa 4.5/5
+### Camilo Ramirez 4.5/5
+
 # Referencias:
 * [CCNA DAY 53: IPv6 with Router-on-a-Stick Inter-VLAN Configuration | ROAS InterVLAN routing with IPv6](https://www.youtube.com/watch?v=TEyhvOLgBrU&ab_channel=GurutechNetworkingTraining)
 * [#CISCO #SWITCH #ROUTER #IPV6 #VLAN #DHCP #DHCPV6 #STATFULL](https://www.youtube.com/watch?v=MbK1SIBklK0&ab_channel=AMIRCISCO)
