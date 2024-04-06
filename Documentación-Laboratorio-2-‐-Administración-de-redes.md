@@ -27,7 +27,7 @@ Para Bogota se le asignó una Vlan para pc1 y pc3, pc2 y pc4, server e impresora
 ![](https://i.ibb.co/Ct1XK8H/topologia.png)
 ## Configuración de red BOG:
 * Al contener una cantidad de dispositivos limitada, optamos por una asignación estática.
-### Switch:
+### Switches:
 ![](https://i.ibb.co/GM28TpT/Switch-BOG.png)
 # 3. Configuración de filtros de paquetes:
 ## ¿Qué es una ACL?
