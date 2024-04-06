@@ -26,6 +26,14 @@
 ## Configuración de los switches:
 
 # 3. Configuración de filtros de paquetes:
+## ¿Qué es una ACL?
+* Una ACL (Access Control List) es una lista de reglas que se utiliza para controlar el tráfico de red al permitir o denegar el paso de paquetes de datos basándose en diversos criterios. Estos criterios pueden incluir direcciones IP de origen y destino, puertos TCP/UDP, protocolos de red, entre otros.
+* En este caso la VLAN 10 se conecta por http (puerto 80) y las otras VLANs se conectan a través del https (puerto 443).
+## Configuración en el router:
+![](https://i.ibb.co/gP7NtMF/Router-ACL.png)
+![](https://i.ibb.co/d70p91v/conf-acl.png)
+* Se crea el Access Control List IPv6 y le asignamos un nombre.
+* Bloqueamos las tres VLAN y digitamos la ip del servidor web (destino) para que exclusivamente la VLAN 10 pueda acceder por medio de http.
 # 4. Configuración de protocolos para comunicación intra e inter VLANs y enrutamiento:
 ## Configuración inter-VLAN IPv6 BOG:
 * Crear las VLANS y configurar el enlace trunk.
