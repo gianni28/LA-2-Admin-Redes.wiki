@@ -31,7 +31,7 @@ Para Bogota se le asignó una Vlan para pc1 y pc3, pc2 y pc4, server e impresora
 Se aplicaron los modelos establecidos de Router y los Switch 
 Para la realización, en los switches de la red de Bogotá Gig0/1 y el Gig0/2 se hace modo Trunk para el traspaso de información, consecuentemente se realiza la creación de cada VLAN creándole su respectivo nombre y después su salida, el paso a seguir es que se le asigna cada VLAN a la salida (ver imagen).
 ![](https://i.ibb.co/GM28TpT/Switch-BOG.png)
-### Routers:
+### Router:
 ## Configuración de red MAD:
 * Para una asignación eficiente, optamos por usar stateful.
 * Con esto conseguimos que, desde el principio, cada dispositivo tiene una IP asignada y conoce la información de su servidor DNS.
@@ -44,6 +44,10 @@ Para los dos switches 2960 se aplicó el modo Trunk para el traspaso de toda la 
 * Lo primero que se hace es crear un IPv6 unicast-routing, con el fin de que entienda de IPv6, y seguidamente se nombran todas las VLANs y por último se agrega el modo Trunk de la entrada 1 hasta la 3 (ver imagen).
 
 ![](https://i.ibb.co/VLfbW89/mls.png)
+### Router:
+* Lo primero que se hace es crear un IPv6 unicast-routing, con el fin de que entienda de IPv6, consecuentemente encendemos la interfaz que lo conecta al MLS, luego, encapsulamos y creamos una interfaz para cada una de las VLANs (ver imagen).
+
+![](https://i.ibb.co/pfTCR5n/router-mad1.png)
 # 3. Configuración de filtros de paquetes:
 ## ¿Qué es una ACL?
 * Una ACL (Access Control List) es una lista de reglas que se utiliza para controlar el tráfico de red al permitir o denegar el paso de paquetes de datos basándose en diversos criterios. Estos criterios pueden incluir direcciones IP de origen y destino, puertos TCP/UDP, protocolos de red, entre otros.
