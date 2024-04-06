@@ -62,6 +62,9 @@ Para los dos switches 2960 se aplicó el modo Trunk para el traspaso de toda la 
 ![](https://i.ibb.co/PYkk1ZF/stateful-MAD.png)
 
 ## Configuración DMZ:
+Primero se especifica en el router cuál interfaz conecta y su red, en este caso con un 1 al inicio dado que es el Gateway (para comunicación y envío de datos), se pone la interfaz y la dirección de la misma, en el caso del DNS server se apagan sus servicios y solamente se deja encendido el DNS, al crearlo, se agrega el nombre y la dirección del servidor web, se guarda y en configuración de FastEthernet se incluye la dirección Ip de IPv6, y el Gateway. 
+Para el servidor Web DNS server ya debe actualizar su dirección con la configuración anteriormente planteada, lo mismo con el Gateway, de la misma manera los servicios se apagan y solamente se deja en encendido en este caso HTTP.
+
 # 3. Configuración de filtros de paquetes:
 ## ¿Qué es una ACL?
 * Una ACL (Access Control List) es una lista de reglas que se utiliza para controlar el tráfico de red al permitir o denegar el paso de paquetes de datos basándose en diversos criterios. Estos criterios pueden incluir direcciones IP de origen y destino, puertos TCP/UDP, protocolos de red, entre otros.
