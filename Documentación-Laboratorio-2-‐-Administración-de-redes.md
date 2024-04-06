@@ -22,6 +22,9 @@
 # 4. Configuración de filtros de paquetes:
 # 5. Configuración de protocolos para comunicación intra e inter VLANs y enrutamiento:
 ## Configuración inter-VLAN IPv6 BOG:
-*
+*Crear las VLANS y configurar el enlace trunk.
+*Configurar direcciones IPV6 a las subinterfaces de los routers, incluir tanto enlace local como GUA.
+*Configurar IPV6 en los PCs de cada LAN.
+![](https://i.ibb.co/mFDrKnW/config-router.png)
 # 6. Configuración del servicio de migración:
 # Cronograma de reuniones:
