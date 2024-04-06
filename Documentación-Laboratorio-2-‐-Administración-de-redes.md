@@ -37,10 +37,12 @@ Para la realización, en los switches de la red de Bogotá Gig0/1 y el Gig0/2 se
 * Con esto conseguimos que, desde el principio, cada dispositivo tiene una IP asignada y conoce la información de su servidor DNS.
 ### Switches 2960:
 Para los dos switches 2960 se aplicó el modo Trunk para el traspaso de toda la información, luego se nombró cada una de las VLANs, y por último se nombra cada switch y la VLAN que posee (ver imagen).
+
 ![](https://i.ibb.co/y0WBYX1/switch-mad.png)
 ### Multilayer Switch 3650:
 * El funcionamiento de este switch es bastante similar al de un router, aunque posee de mas funcionalidades.
 * Lo primero que se hace es crear un IPv6 unicast-routing, con el fin de que entienda de IPv6, y seguidamente se nombran todas las VLANs y por último se agrega el modo Trunk de la entrada 1 hasta la 3 (ver imagen).
+
 ![](https://i.ibb.co/VLfbW89/mls.png)
 # 3. Configuración de filtros de paquetes:
 ## ¿Qué es una ACL?
