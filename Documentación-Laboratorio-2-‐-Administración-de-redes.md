@@ -98,3 +98,10 @@ Para la realización del mismo este, utilizamos de guía esta imagen.
 Para la configuración del túnel, hay ciertas modificaciones que se tuvieron que realizar para nuestro proyecto, en la segunda línea de código podemos ver como se utiliza una dirección en el source, nosotros utilizamos la interfaz del router (0/3/0), luego, activamos el modo isatap y creamos una red aparte que sirve como llamado. Para el ruteo también cambia ya que nosotros solo contamos con la conexión en dos routers, es por eso que en la Routing Configuration solo nombramos estos dos.
 # Cronograma de reuniones:
 ![](https://i.ibb.co/mNVWdPk/exc.png)
+
+# Retos presentados:
+* No se pudo utilizar el servidor DHCP en la red de Bogotá, debido a que el router no posee de una función que si se tiene con IPv4 (helper address), por ello la red no pudo detectarlo.
+* No se pudo lograr la conexión con el túnel ISATAP, aunque no se conoce el motivo debido a que las direcciones se asignaron correctamente, creemos que puede haber sido un error en algun comando.
+
+# Conclusiones:
+* Gracias a este laboratorio profundizamos nuestros conocimientos acerca de las redes IPv6 e IPv4 y las formas en las que estas pueden integrarse en un sistema de red contemporaneamente, tambien aprendimos más acerca de los filtros de paquetes (ACLs) que en este caso utilizamos para bloquear la conexion a un servidor web por medio de puertos especificos, entendimos tambien acerca de metodos de asignación como stateful para la configuración de la red de Madrid.
