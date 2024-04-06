@@ -2,9 +2,11 @@
 
 # 1. Desarrollo del esquema de direccionamiento IPv6 e IPv4:
 ## Subneteo de la intranet BOG:
+![](https://i.ibb.co/f2JbVWg/BOg.png)
 ![](https://i.ibb.co/S6gwGzV/intranet-bog.png)
 
 ## Subneteo de la intranet MAD:
+![](https://i.ibb.co/cF3J4Mp/MAD.png)
 ![](https://i.ibb.co/WFVgbwR/intranet-mad.png)
 
 ## Subneteo DMZ e ISP BOG:
