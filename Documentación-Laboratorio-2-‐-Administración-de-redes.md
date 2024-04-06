@@ -28,6 +28,7 @@ Para Bogota se le asignó una Vlan para pc1 y pc3, pc2 y pc4, server e impresora
 ## Configuración de red BOG:
 * Al contener una cantidad de dispositivos limitada, optamos por una asignación estática.
 ### Switch:
+![](https://i.ibb.co/GM28TpT/Switch-BOG.png)
 # 3. Configuración de filtros de paquetes:
 ## ¿Qué es una ACL?
 * Una ACL (Access Control List) es una lista de reglas que se utiliza para controlar el tráfico de red al permitir o denegar el paso de paquetes de datos basándose en diversos criterios. Estos criterios pueden incluir direcciones IP de origen y destino, puertos TCP/UDP, protocolos de red, entre otros.
