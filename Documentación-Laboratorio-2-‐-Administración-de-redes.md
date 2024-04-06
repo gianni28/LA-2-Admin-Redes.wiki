@@ -80,6 +80,12 @@ Para los dos switches 2960 se aplicó el modo Trunk para el traspaso de toda la 
 * Crear las VLANS y configurar el enlace trunk.
 * Configurar direcciones IPV6 a las subinterfaces de los routers, incluir tanto enlace local como GUA.
 * Configurar IPV6 en los PCs de cada LAN.
-* ![](https://i.ibb.co/mFDrKnW/config-router.png)
+
 # 5. Configuración del servicio de migración:
+## Configuración Tunnel ISATAP:
+* La interfaz 0/3/0 debe tener una IP IPv6 y una IPv4
+
+Para la realización del mismo este, utilizamos de guía esta imagen.
+
+![](https://i.ibb.co/0cdC6Dd/tunnelisatap.png)
 # Cronograma de reuniones:
