@@ -81,10 +81,11 @@ Para el servidor Web DNS server ya debe actualizar su dirección con la configur
 * ![](https://i.ibb.co/p4YN4BG/3ACL.png)
 * Para la VLAN se quiere utilizar únicamente http, por lo tanto, se crea una ACL que bloquee el puerto 443 (https) y se le agrega a la VLAN 10. 
 # 4. Configuración de protocolos para comunicación intra e inter VLANs y enrutamiento:
-## Configuración inter-VLAN IPv6 BOG:
+## Configuración inter-VLAN IPv6:
 * Crear las VLANS y configurar el enlace trunk.
 * Configurar direcciones IPV6 a las subinterfaces de los routers, incluir tanto enlace local como GUA.
 * Configurar IPV6 en los PCs de cada LAN.
+De esta manera los switches pueden comunicarse dentro de las mismas VLANs y gracias a los routers se pueden comunicar entre VLANs.
 
 # 5. Configuración del servicio de migración:
 ## Configuración Tunnel ISATAP:
