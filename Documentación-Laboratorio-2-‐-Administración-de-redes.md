@@ -3,23 +3,23 @@
 # 1. Desarrollo del esquema de direccionamiento IPv6 e IPv4:
 Para la intranet de Bogota, Madrid y DMZ e ISP (en este caso representando cada una la conexión entre el router de ISP España y R España, la otra de la misma manera ISP Bogota y R Bogota) se realizó su desarrollo de esquema con su respectivo subneteo. 
 Para la última imagen se hace referencia al subneteo para el internet y sus divisiones establecidas
-## Subneteo de la intranet BOG:
+## 1.a Subneteo de la intranet BOG:
 Para Bogota se le asignó una Vlan para pc1 y pc3, pc2 y pc4, server e impresora y finalmente uno para native.
 ![](https://i.ibb.co/f2JbVWg/BOg.png)
 ![](https://i.ibb.co/S6gwGzV/intranet-bog.png)
 
-## Subneteo de la intranet MAD:
+## 2.a Subneteo de la intranet MAD:
 ![](https://i.ibb.co/cF3J4Mp/MAD.png)
 ![](https://i.ibb.co/WFVgbwR/intranet-mad.png)
 
-## Subneteo DMZ e ISP BOG:
+## 3.a Subneteo DMZ e ISP BOG:
 ![](https://i.ibb.co/0nMVfYF/DMZ.png)
 ![](https://i.ibb.co/r58LTz8/Captura-de-pantalla-2024-04-05-181944.png)
 
-## Subneteo ISP ESP:
+## 4.a Subneteo ISP ESP:
 ![](https://i.ibb.co/0hsZGv9/ISP-ESP.png)
 
-## Subneteo routers:
+## 5.a Subneteo routers:
 ![](https://i.ibb.co/8YT8wGX/routers.png)
 ![](https://i.ibb.co/SNqJHCr/subneteo-routers.png)
 
