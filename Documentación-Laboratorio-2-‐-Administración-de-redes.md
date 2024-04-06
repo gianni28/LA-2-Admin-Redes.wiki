@@ -10,8 +10,12 @@
 ## Subneteo DMZ e ISP BOG:
 ![](https://i.ibb.co/r58LTz8/Captura-de-pantalla-2024-04-05-181944.png)
 
-## Subneteo ISP ESP
+## Subneteo ISP ESP:
 ![](https://i.ibb.co/0hsZGv9/ISP-ESP.png)
+
+## Subneteo routers:
+![](https://i.ibb.co/8YT8wGX/routers.png)
+![](https://i.ibb.co/SNqJHCr/subneteo-routers.png)
 
 # 2. Montaje de la topología de red en Cisco Packet Tracer:
 ![](https://i.ibb.co/Ct1XK8H/topologia.png)
