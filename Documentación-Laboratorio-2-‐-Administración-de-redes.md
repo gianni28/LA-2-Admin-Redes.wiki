@@ -10,6 +10,7 @@
 ![](https://i.ibb.co/WFVgbwR/intranet-mad.png)
 
 ## Subneteo DMZ e ISP BOG:
+![](https://i.ibb.co/0nMVfYF/DMZ.png)
 ![](https://i.ibb.co/r58LTz8/Captura-de-pantalla-2024-04-05-181944.png)
 
 ## Subneteo ISP ESP:
