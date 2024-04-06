@@ -105,3 +105,11 @@ Para la configuración del túnel, hay ciertas modificaciones que se tuvieron qu
 
 # Conclusiones:
 * Gracias a este laboratorio profundizamos nuestros conocimientos acerca de las redes IPv6 e IPv4 y las formas en las que estas pueden integrarse en un sistema de red contemporaneamente, tambien aprendimos más acerca de los filtros de paquetes (ACLs) que en este caso utilizamos para bloquear la conexion a un servidor web por medio de puertos especificos, entendimos tambien acerca de metodos de asignación como stateful para la configuración de la red de Madrid.
+
+# Recomendaciones:
+
+# Referencias:
+* [CCNA DAY 53: IPv6 with Router-on-a-Stick Inter-VLAN Configuration | ROAS InterVLAN routing with IPv6](https://www.youtube.com/watch?v=TEyhvOLgBrU&ab_channel=GurutechNetworkingTraining)
+* [#CISCO #SWITCH #ROUTER #IPV6 #VLAN #DHCP #DHCPV6 #STATFULL](https://www.youtube.com/watch?v=MbK1SIBklK0&ab_channel=AMIRCISCO)
+* [Configurar EIGRP en cisco packet tracer](https://www.youtube.com/watch?v=TAzxcDtA8KM&ab_channel=RuddyChambiChoque)
+* [Configurar OSPF en cisco packet tracer](https://www.youtube.com/watch?v=dP8zCQGQZv0&ab_channel=RuddyChambiChoque)
