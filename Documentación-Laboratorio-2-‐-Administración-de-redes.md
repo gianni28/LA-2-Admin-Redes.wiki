@@ -94,5 +94,5 @@ Para la realización del mismo este, utilizamos de guía esta imagen.
 
 ![](https://i.ibb.co/0cdC6Dd/tunnelisatap.png)
 
-Para la configuración del túnel, hay ciertas modificaciones que se tuvieron que realizar para nuestro proyecto, en la segunda línea de código podemos ver como se utiliza una dirección en el source, nosotros utilizamos la interfaz del router (0/3/0), luego, activamos el modo isatap y creamos una red aparte que sirve como llamado
+Para la configuración del túnel, hay ciertas modificaciones que se tuvieron que realizar para nuestro proyecto, en la segunda línea de código podemos ver como se utiliza una dirección en el source, nosotros utilizamos la interfaz del router (0/3/0), luego, activamos el modo isatap y creamos una red aparte que sirve como llamado. Para el ruteo también cambia ya que nosotros solo contamos con la conexión en dos routers, es por eso que en la Routing Configuration solo nombramos estos dos.
 # Cronograma de reuniones:
