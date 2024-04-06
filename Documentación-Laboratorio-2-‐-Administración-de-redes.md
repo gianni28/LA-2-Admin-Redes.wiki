@@ -56,6 +56,12 @@ Para los dos switches 2960 se aplicó el modo Trunk para el traspaso de toda la 
 * Lo primero que se hace es crear un IPv6 unicast-routing, con el fin de que entienda de IPv6, consecuentemente encendemos la interfaz que lo conecta al MLS, luego, encapsulamos y creamos una interfaz para cada una de las VLANs (ver imagen).
 
 ![](https://i.ibb.co/pfTCR5n/router-mad1.png)
+
+* Para hacerlo stateful, lo primero que se hizo fué crear un DHCP pool para cada una de las VLANs y ponemos en cada una desde que dirección reciben las IPs,de igual manera, a cada una de ellas se les agregó el servidor DHCP
+
+![](https://i.ibb.co/PYkk1ZF/stateful-MAD.png)
+
+## Configuración DMZ:
 # 3. Configuración de filtros de paquetes:
 ## ¿Qué es una ACL?
 * Una ACL (Access Control List) es una lista de reglas que se utiliza para controlar el tráfico de red al permitir o denegar el paso de paquetes de datos basándose en diversos criterios. Estos criterios pueden incluir direcciones IP de origen y destino, puertos TCP/UDP, protocolos de red, entre otros.
