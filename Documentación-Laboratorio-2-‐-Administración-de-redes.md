@@ -57,7 +57,7 @@ Para los dos switches 2960 se aplicó el modo Trunk para el traspaso de toda la 
 
 ![](https://i.ibb.co/pfTCR5n/router-mad1.png)
 
-* Para hacerlo stateful, lo primero que se hizo fué crear un DHCP pool para cada una de las VLANs y ponemos en cada una desde que dirección reciben las IPs,de igual manera, a cada una de ellas se les agregó el servidor DHCP
+* Para hacerlo stateful, lo primero que se hizo fué crear un DHCP pool para cada una de las VLANs y ponemos en cada una desde que dirección reciben las IPs,de igual manera, a cada una de ellas se les agregó el servidor DHCP (ver imagen).
 
 ![](https://i.ibb.co/PYkk1ZF/stateful-MAD.png)
 
