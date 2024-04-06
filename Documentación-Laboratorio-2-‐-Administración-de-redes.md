@@ -34,6 +34,10 @@
 ![](https://i.ibb.co/d70p91v/conf-acl.png)
 * Se crea el Access Control List IPv6 y le asignamos un nombre.
 * Bloqueamos las tres VLAN y digitamos la ip del servidor web (destino) para que exclusivamente la VLAN 10 pueda acceder por medio de http.
+![](https://i.ibb.co/YNbR5Ff/2ACL.png)
+* Aquí se agrega manualmente el ACL a cada VLAN y se filtra únicamente el tráfico de los paquetes de entrada, se realiza el mismo proceso para la interfaz de la VLAN 20, 30 y 40.
+![](https://i.ibb.co/p4YN4BG/3ACL.png)
+* Para la VLAN se quiere utilizar únicamente http, por lo tanto, se crea una ACL que bloquee el puerto 443 (https) y se le agrega a la VLAN 10. 
 # 4. Configuración de protocolos para comunicación intra e inter VLANs y enrutamiento:
 ## Configuración inter-VLAN IPv6 BOG:
 * Crear las VLANS y configurar el enlace trunk.
