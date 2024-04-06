@@ -28,6 +28,8 @@ Para Bogota se le asignó una Vlan para pc1 y pc3, pc2 y pc4, server e impresora
 ## Configuración de red BOG:
 * Al contener una cantidad de dispositivos limitada, optamos por una asignación estática.
 ### Switches:
+Se aplicaron los modelos establecidos de Router y los Switch 
+Para la realización en el Switch en el caso de Bogota Gig0/1 y el Gig0/2  se hacen modo Trunk para el traspaso de información, consecuentemente se realiza la creación de cada Vlan creándole su respectivo nombre y después su salida, el paso a seguir es que se le asigna cada Vlan a la salida (ver imagen).
 ![](https://i.ibb.co/GM28TpT/Switch-BOG.png)
 # 3. Configuración de filtros de paquetes:
 ## ¿Qué es una ACL?
