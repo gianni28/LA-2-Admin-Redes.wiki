@@ -25,9 +25,9 @@ Para Bogota se le asignó una Vlan para pc1 y pc3, pc2 y pc4, server e impresora
 
 # 2. Montaje de la topología de red en Cisco Packet Tracer y configuración de servicios de red:
 ![](https://i.ibb.co/Ct1XK8H/topologia.png)
-## Configuración de los routers:
-## Configuración de los switches:
-
+## Configuración de red BOG:
+* Al contener una cantidad de dispositivos limitada, optamos por una asignación estática.
+### Switch:
 # 3. Configuración de filtros de paquetes:
 ## ¿Qué es una ACL?
 * Una ACL (Access Control List) es una lista de reglas que se utiliza para controlar el tráfico de red al permitir o denegar el paso de paquetes de datos basándose en diversos criterios. Estos criterios pueden incluir direcciones IP de origen y destino, puertos TCP/UDP, protocolos de red, entre otros.
